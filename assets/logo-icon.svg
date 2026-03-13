@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background transparent -->
+  <g transform="translate(50, 55)">
+    <!-- Top Face (White/Light Grey) -->
+    <polygon points="0,-40 34.64,-20 0,0 -34.64,-20" fill="#FFFFFF" />
+    
+    <!-- Left Face (Orange) -->
+    <polygon points="-34.64,-20 0,0 0,40 -34.64,20" fill="#FF5A00" />
+    
+    <!-- Right Face (Black) -->
+    <polygon points="0,0 34.64,-20 34.64,20 0,40" fill="#1A1A1A" />
+    
+    <!-- Inner lines to emphasize structure/resilience -->
+    <line x1="0" y1="0" x2="0" y2="40" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="0" y1="0" x2="-34.64" y2="-20" stroke="#1A1A1A" stroke-width="2" />
+    <line x1="0" y1="0" x2="34.64" y2="-20" stroke="#FF5A00" stroke-width="2" />
+  </g>
+</svg>

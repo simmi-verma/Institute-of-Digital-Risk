@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="100%" height="100%">
+  <!-- Icon Section (Scaled and translated) -->
+  <g transform="translate(40, 45) scale(0.6)">
+    <!-- Top Face (White/Light Grey) -->
+    <polygon points="0,-40 34.64,-20 0,0 -34.64,-20" fill="#FFFFFF" />
+    <!-- Left Face (Orange) -->
+    <polygon points="-34.64,-20 0,0 0,40 -34.64,20" fill="#FF5A00" />
+    <!-- Right Face (Black) -->
+    <polygon points="0,0 34.64,-20 34.64,20 0,40" fill="#1A1A1A" />
+    <!-- Inner lines point -> stroke -->
+    <line x1="0" y1="0" x2="0" y2="40" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="0" y1="0" x2="-34.64" y2="-20" stroke="#1A1A1A" stroke-width="2" />
+    <line x1="0" y1="0" x2="34.64" y2="-20" stroke="#FF5A00" stroke-width="2" />
+  </g>
+
+  <!-- Text Section -->
+  <g font-family="'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <!-- Main text: "Institute of" -->
+    <text x="85" y="32" font-size="20" font-weight="400" fill="#1A1A1A" letter-spacing="1">Institute of</text>
+    <!-- Highlight text: "Digital Risk" -->
+    <text x="85" y="58" font-size="26" font-weight="700" fill="#FF5A00" letter-spacing="0.5">Digital Risk</text>
+  </g>
+</svg>
